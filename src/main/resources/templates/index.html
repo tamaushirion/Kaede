@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>楓組 | 採用・会社案内</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="opening" id="opening">
+    <img src="/images/logo.jpg" alt="楓組ロゴ">
+    <p>街を支える、誇れる仕事。</p>
+</div>
+
+<div class="page-transition" id="pageTransition">
+    <div class="loader"></div>
+</div>
+
+<header class="site-header" id="header">
+    <a href="/" class="logo-link">
+        <img src="/images/logo.jpg" alt="楓組">
+    </a>
+
+    <nav class="nav" id="nav">
+	    <a href="/">HOME</a>
+	    <a href="/company">会社紹介</a>
+	    <a href="/works">事業内容</a>
+	    <a href="/staff">社員の声</a>
+	    <a href="/news">ニュース</a>
+	    <a href="/requirements">募集要項</a>
+	    <a href="/contact" class="nav-cta">応募する</a>
+	</nav>
+
+    <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<main>
+
+    <section class="hero parallax">
+        <div class="hero-inner reveal">
+            <p class="hero-label">KAEDEGUMI RECRUIT</p>
+            <h1>街を支える、<br>誇れる仕事。</h1>
+            <p>
+                株式会社楓組は、埼玉県吉川市を拠点に、とび・土工工事を行う建設会社です。
+    			現場の安全と品質を大切にし、街づくりを支える仕事に取り組んでいます。
+			</p>
+			<p>
+			    未経験の方でも安心して働けるよう、道具の使い方や現場での動き方から丁寧に教えます。
+			    手に職をつけたい方、誇れる仕事をしたい方を歓迎します。
+			</p>
+
+            <div class="hero-buttons">
+                <a href="/contact" class="btn primary">応募する</a>
+                <a href="/works" class="btn secondary">事業内容を見る</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section white">
+        <div class="section-title reveal">
+            <p>ABOUT</p>
+            <h2>楓組について</h2>
+        </div>
+
+        <div class="two-column">
+            <div class="reveal">
+                <h3>技術だけでなく、人を育てる会社へ。</h3>
+                <p>
+                    楓組では、現場での安全・品質・チームワークを大切にしています。
+                    経験よりも、真面目に学ぶ姿勢や仲間を大切にできる人柄を重視しています。
+                </p>
+                <p>
+                    若い未経験者でも安心して働けるよう、基礎から丁寧に教えます。
+                    「職人として稼ぎたい」「手に職をつけたい」そんな方を歓迎します。
+                </p>
+            </div>
+
+            <div class="image-card reveal">
+                <img src="/images/work.jpg" alt="楓組の現場">
+            </div>
+        </div>
+    </section>
+
+    <section class="section gray">
+        <div class="section-title reveal">
+            <p>MERIT</p>
+            <h2>当社で働くメリット</h2>
+        </div>
+
+        <div class="card-grid">
+            <div class="merit-card reveal">
+                <span>01</span>
+                <h3>未経験から育てる環境</h3>
+                <p>
+                    道具の名前、現場での動き方、安全確認まで基礎から教えます。
+                </p>
+            </div>
+
+            <div class="merit-card reveal">
+                <span>02</span>
+                <h3>安定した仕事量</h3>
+                <p>
+                    関東エリアの現場を中心に、継続して仕事があります。
+                </p>
+            </div>
+
+            <div class="merit-card reveal">
+                <span>03</span>
+                <h3>仲間を大切にする社風</h3>
+                <p>
+                    少数精鋭だからこそ距離が近く、相談しやすい環境です。
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section white">
+        <div class="section-title reveal">
+            <p>BUSINESS</p>
+            <h2>事業内容</h2>
+        </div>
+
+        <div class="business-list">
+            <div class="business-item reveal">
+                <h3>足場工事</h3>
+                <p>建設現場で職人が安全に作業するための足場を組み立てます。</p>
+            </div>
+
+            <div class="business-item reveal">
+                <h3>鳶工事</h3>
+                <p>高所作業を含む現場で、建設の基盤を支える仕事を行います。</p>
+            </div>
+
+            <div class="business-item reveal">
+                <h3>土工工事</h3>
+                <p>建設現場に必要な土工・補助作業などを行います。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section navy-section">
+        <div class="section-title light reveal">
+            <p>DAILY FLOW</p>
+            <h2>1日の流れ</h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <span>08:00</span>
+                <h3>作業開始</h3>
+                <p>朝礼・安全確認をして現場作業を開始します。</p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <span>10:00</span>
+                <h3>休憩</h3>
+                <p>体調を整えながら安全第一で進めます。</p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <span>12:00</span>
+                <h3>昼休憩</h3>
+                <p>しっかり休んで午後の作業に備えます。</p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <span>17:00</span>
+                <h3>作業終了</h3>
+                <p>片付け・翌日の準備をして終了です。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section white">
+        <div class="section-title reveal">
+            <p>STAFF VOICE</p>
+            <h2>社員の声</h2>
+        </div>
+
+        <div class="slider reveal">
+            <button class="slider-btn prev" id="prevBtn">‹</button>
+
+            <div class="slider-track" id="sliderTrack">
+                <div class="staff-slide">
+                    <img src="/images/staff01.jpg" alt="社員の声">
+                    <h3>未経験でも安心して始められました。</h3>
+                    <p>
+                        最初は分からないことばかりでしたが、先輩が近くで教えてくれました。
+                    </p>
+                </div>
+
+                <div class="staff-slide">
+                    <img src="/images/staff02.jpg" alt="社員の声">
+                    <h3>仲間と働く達成感があります。</h3>
+                    <p>
+                        現場はチームで動くので、一人ではない安心感があります。
+                    </p>
+                </div>
+
+                <div class="staff-slide">
+                    <img src="/images/staff03.jpg" alt="社員の声">
+                    <h3>手に職がつく仕事です。</h3>
+                    <p>
+                        できることが増えるほど自信になり、将来の武器になります。
+                    </p>
+                </div>
+            </div>
+
+            <button class="slider-btn next" id="nextBtn">›</button>
+        </div>
+    </section>
+
+    <section class="section gray">
+        <div class="section-title reveal">
+            <p>NEWS</p>
+            <h2>ニュース</h2>
+        </div>
+
+        <div class="news-grid">
+            <article class="news-card reveal">
+                <img src="/images/news01.jpg" alt="ニュース">
+                <p class="date">2026.06.06</p>
+                <h3>ホームページを公開しました</h3>
+                <p>楓組の会社情報・採用情報を発信していきます。</p>
+            </article>
+
+            <article class="news-card reveal">
+                <img src="/images/work.jpg" alt="ニュース">
+                <p class="date">BLOG</p>
+                <h3>現場の様子を発信予定</h3>
+                <p>写真や動画で、会社の雰囲気を伝えていきます。</p>
+            </article>
+
+            <article class="news-card reveal">
+                <img src="/images/hero.jpg" alt="ニュース">
+                <p class="date">INSTAGRAM</p>
+                <h3>Instagramも更新中</h3>
+                <p>最新情報や現場の雰囲気はInstagramでもご覧いただけます。</p>
+            </article>
+        </div>
+        
+        <div class="center reveal">
+    		<a href="/news" class="more-link">
+        	ニュース一覧へ <span>→</span>
+    		</a>
+		</div>
+
+        <div class="center reveal">
+            <a href="https://www.instagram.com/kaedegumi.co.jp/" target="_blank" class="btn instagram">
+                Instagramを見る
+            </a>
+        </div>
+    </section>
+
+    <section class="section cta-section">
+        <div class="reveal">
+            <p>RECRUIT</p>
+            <h2>未経験から、誇れる職人へ。</h2>
+            <a href="/contact" class="btn primary">応募する</a>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <img src="/images/logo.jpg" alt="株式会社楓組" class="footer-logo">
+            <p>街を支える、誇れる仕事。</p>
+        </div>
+
+        <div>
+            <h3>株式会社楓組</h3>
+            <p>代表者名：三好 慎吾</p>
+            <p>所在地：〒342-0055 埼玉県吉川市吉川228</p>
+            <p>他の拠点：〒342-0033 埼玉県吉川市中曽根2-17-10</p>
+            <p>電話番号：048-981-7664</p>
+            <p>資本金：100千円</p>
+            <p>建設業許可番号：埼玉県知事許可 第070877号</p>
+            <p>業務内容：とび・土工工事</p>
+            <p>Mail：kaedegumi-kobayashi@gmail.com</p>
+        </div>
+    </div>
+
+    <p class="copy">© KAEDEGUMI All Rights Reserved.</p>
+</footer>
+
+<a href="/contact" class="fixed-cta">応募する</a>
+<a href="#" class="page-top" id="pageTop">↑</a>
+
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>

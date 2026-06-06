@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>代表メッセージ・社員の声 | 楓組</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<header class="site-header">
+    <a href="/" class="logo-link">
+        <img src="/images/logo.jpg" alt="株式会社楓組">
+    </a>
+    <nav class="nav" id="nav">
+	    <a href="/">HOME</a>
+	    <a href="/company">会社紹介</a>
+	    <a href="/works">事業内容</a>
+	    <a href="/staff">社員の声</a>
+	    <a href="/news">ニュース</a>
+	    <a href="/requirements">募集要項</a>
+	    <a href="/contact" class="nav-cta">応募する</a>
+	</nav>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</header>
+
+<section class="page-hero">
+    <div class="reveal">
+        <p class="label">MESSAGE</p>
+        <h1>代表メッセージ・社員の声</h1>
+    </div>
+</section>
+
+<section class="section dark">
+    <div class="two-column">
+        <div class="staff-img president"></div>
+        <div class="reveal">
+            <p class="label">PRESIDENT MESSAGE</p>
+            <h2>未経験でも、本気なら必ず育てます。</h2>
+            <p>
+                最初からできる人はいません。大切なのは、毎日少しずつ覚えること。
+                楓組では、技術だけでなく、安全意識や礼儀も大切にしています。
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-title reveal">
+        <p>STAFF VOICE</p>
+        <h2>先輩社員の声</h2>
+    </div>
+
+    <div class="slider reveal">
+        <button class="slider-btn prev" id="prevBtn">‹</button>
+
+        <div class="slider-track" id="sliderTrack">
+            <div class="staff-slide">
+                <div class="staff-img staff01"></div>
+                <h3>未経験でも安心でした。</h3>
+                <p>最初は分からないことだらけでしたが、先輩が近くで教えてくれました。</p>
+            </div>
+            <div class="staff-slide">
+                <div class="staff-img staff02"></div>
+                <h3>仲間と働く達成感があります。</h3>
+                <p>きつい時もありますが、終わった時の達成感は大きいです。</p>
+            </div>
+            <div class="staff-slide">
+                <div class="staff-img staff03"></div>
+                <h3>成長が目に見える仕事です。</h3>
+                <p>できることが増えるたびに、自分に自信がつきます。</p>
+            </div>
+        </div>
+
+        <button class="slider-btn next" id="nextBtn">›</button>
+    </div>
+</section>
+
+<a href="/apply" class="fixed-cta">応募する</a>
+<a href="#" class="page-top" id="pageTop">↑</a>
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>

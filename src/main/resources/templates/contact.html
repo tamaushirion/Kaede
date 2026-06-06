@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>応募する | 楓組</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="page-transition" id="pageTransition">
+    <div class="loader"></div>
+</div>
+
+<header class="site-header scrolled">
+    <a href="/" class="logo-link">
+        <img src="/images/logo.jpg" alt="楓組">
+    </a>
+
+    <nav class="nav" id="nav">
+        <a href="/">HOME</a>
+        <a href="/company">会社紹介</a>
+        <a href="/works">事業内容</a>
+        <a href="/staff">社員の声</a>
+        <a href="/news">ニュース</a>
+        <a href="/requirements">募集要項</a>
+        <a href="/contact" class="nav-cta">応募する</a>
+    </nav>
+
+    <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<section class="page-hero">
+    <div class="reveal">
+        <p>ENTRY</p>
+        <h1>応募フォーム</h1>
+    </div>
+</section>
+
+<section class="section gray">
+    <div class="section-title reveal">
+        <p>ENTRY FORM</p>
+        <h2>応募情報入力</h2>
+    </div>
+
+    <form class="apply-form reveal"
+          th:action="@{/contact/confirm}"
+          th:object="${applicationForm}"
+          method="post">
+
+        <p class="required-note">
+            <span>必須</span> の項目は必ず入力してください。
+        </p>
+
+        <label class="form-label">
+            お名前 <span>必須</span>
+        </label>
+        <input type="text"
+               th:field="*{name}"
+               placeholder="例：山田 太郎">
+        <p class="field-error"
+           th:if="${#fields.hasErrors('name')}"
+           th:errors="*{name}">
+        </p>
+
+        <label class="form-label">
+            ふりがな <span>必須</span>
+        </label>
+        <input type="text"
+               th:field="*{furigana}"
+               placeholder="例：やまだ たろう">
+        <p class="field-error"
+           th:if="${#fields.hasErrors('furigana')}"
+           th:errors="*{furigana}">
+        </p>
+
+        <label class="form-label">
+            生年月日 <span>必須</span>
+        </label>
+        <div class="birthday-group">
+            <select th:field="*{birthYear}">
+                <option value="">年を選択</option>
+                <option th:each="year : ${#numbers.sequence(2026, 1950, -1)}"
+				        th:value="${year}"
+				        th:text="${year + '年'}">
+				</option>
+            </select>
+
+            <select th:field="*{birthMonth}">
+                <option value="">月を選択</option>
+                <option th:each="month : ${#numbers.sequence(1, 12)}"
+                        th:value="${month}"
+                        th:text="${month + '月'}">
+                </option>
+            </select>
+
+            <select th:field="*{birthDay}">
+                <option value="">日を選択</option>
+                <option th:each="day : ${#numbers.sequence(1, 31)}"
+                        th:value="${day}"
+                        th:text="${day + '日'}">
+                </option>
+            </select>
+        </div>
+        <p class="field-error"
+           th:if="${#fields.hasErrors('birthYear')}"
+           th:errors="*{birthYear}">
+        </p>
+        <p class="field-error"
+           th:if="${#fields.hasErrors('birthMonth')}"
+           th:errors="*{birthMonth}">
+        </p>
+        <p class="field-error"
+           th:if="${#fields.hasErrors('birthDay')}"
+           th:errors="*{birthDay}">
+        </p>
+
+        <label class="form-label">
+            年齢 <span>必須</span>
+        </label>
+        <input type="number"
+               th:field="*{age}"
+               placeholder="例：25"
+               min="15"
+               max="80">
+        <p class="field-error"
+           th:if="${#fields.hasErrors('age')}"
+           th:errors="*{age}">
+        </p>
+
+        <label class="form-label">
+            電話番号 <span>必須</span>
+        </label>
+        <input type="tel"
+               th:field="*{phone}"
+               placeholder="例：09012345678">
+        <p class="field-error"
+           th:if="${#fields.hasErrors('phone')}"
+           th:errors="*{phone}">
+        </p>
+
+        <label class="form-label">
+            メールアドレス <span>必須</span>
+        </label>
+        <input type="email"
+               th:field="*{email}"
+               placeholder="例：example@gmail.com">
+        <p class="field-error"
+           th:if="${#fields.hasErrors('email')}"
+           th:errors="*{email}">
+        </p>
+
+        <label class="form-label">
+            応募区分 <span>必須</span>
+        </label>
+        <select th:field="*{experience}">
+            <option value="">選択してください</option>
+            <option value="未経験（歓迎）">未経験（歓迎）</option>
+            <option value="経験者">経験者</option>
+            <option value="まずは話を聞きたい">まずは話を聞きたい</option>
+        </select>
+        <p class="field-error"
+           th:if="${#fields.hasErrors('experience')}"
+           th:errors="*{experience}">
+        </p>
+
+        <label class="form-label">
+            質問・自己PR・お問い合わせ内容 <span>必須</span>
+        </label>
+        <textarea th:field="*{message}"
+                  placeholder="例：未経験ですが、手に職をつけて長く働きたいです。面接可能な日程を相談したいです。"></textarea>
+        <p class="field-error"
+           th:if="${#fields.hasErrors('message')}"
+           th:errors="*{message}">
+        </p>
+
+        <p class="form-help">
+            20文字以上で入力してください。
+        </p>
+
+        <p class="entry-message">
+            営業電話は行いません。<br>
+            応募前の相談だけでも歓迎しております。
+        </p>
+
+        <button type="submit">
+            入力内容を確認する
+        </button>
+
+    </form>
+</section>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <img src="/images/logo.jpg" alt="株式会社楓組" class="footer-logo">
+            <p>街を支える、誇れる仕事。</p>
+        </div>
+
+        <div>
+            <h3>株式会社楓組</h3>
+            <p>代表者名：三好 慎吾</p>
+            <p>所在地：〒342-0055 埼玉県吉川市吉川228</p>
+            <p>他の拠点：〒342-0033 埼玉県吉川市中曽根2-17-10</p>
+            <p>電話番号：048-981-7664</p>
+            <p>資本金：100千円</p>
+            <p>建設業許可番号：埼玉県知事許可 第070877号</p>
+            <p>業務内容：とび・土工工事</p>
+            <p>Mail：kaedegumi-kobayashi@gmail.com</p>
+        </div>
+    </div>
+
+    <p class="copy">© KAEDEGUMI All Rights Reserved.</p>
+</footer>
+
+<a href="#" class="page-top" id="pageTop">↑</a>
+
+<script th:src="@{/js/main.js}"></script>
+
+</body>
+</html>
