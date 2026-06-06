@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>事業内容 | 株式会社楓組</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="page-transition" id="pageTransition">
+    <div class="loader"></div>
+</div>
+
+<header class="site-header scrolled">
+    <a href="/" class="logo-link">
+        <img src="/images/logo.jpg" alt="株式会社楓組">
+    </a>
+
+    <nav class="nav" id="nav">
+	    <a href="/">HOME</a>
+	    <a href="/company">会社紹介</a>
+	    <a href="/works">事業内容</a>
+	    <a href="/staff">社員の声</a>
+	    <a href="/news">ニュース</a>
+	    <a href="/requirements">募集要項</a>
+	    <a href="/contact" class="nav-cta">応募する</a>
+	</nav>
+
+    <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<section class="page-hero">
+    <div class="reveal">
+        <p>BUSINESS</p>
+        <h1>事業内容</h1>
+    </div>
+</section>
+
+<section class="section white">
+    <div class="section-title reveal">
+        <p>OUR BUSINESS</p>
+        <h2>街づくりを支える仕事</h2>
+    </div>
+
+    <div class="two-column">
+        <div class="reveal">
+            <h3>とび・土工工事を通じて、現場の安全と品質を支えます。</h3>
+            <p>
+                株式会社楓組は、埼玉県吉川市を拠点に、とび・土工工事を行っています。
+                建設現場において、安全に作業を進めるための環境づくりを大切にしています。
+            </p>
+            <p>
+                未経験の方は、まず道具の名前や資材の扱い方、現場での安全確認から覚えていきます。
+                先輩社員が基礎から丁寧に教えるので、安心して始められます。
+            </p>
+        </div>
+
+        <div class="image-card reveal">
+            <img src="/images/work.jpg" alt="株式会社楓組の事業内容">
+        </div>
+    </div>
+</section>
+
+<section class="section gray">
+    <div class="section-title reveal">
+        <p>SERVICE</p>
+        <h2>主な業務</h2>
+    </div>
+
+    <div class="card-grid">
+        <div class="merit-card reveal">
+            <span>01</span>
+            <h3>とび工事</h3>
+            <p>
+                建設現場で高所作業を安全に行うため、現場の状況に合わせた作業を行います。
+            </p>
+        </div>
+
+        <div class="merit-card reveal">
+            <span>02</span>
+            <h3>土工工事</h3>
+            <p>
+                建設現場に必要な土工・補助作業を行い、現場全体の進行を支えます。
+            </p>
+        </div>
+
+        <div class="merit-card reveal">
+            <span>03</span>
+            <h3>足場関連作業</h3>
+            <p>
+                職人が安全に作業できるよう、足場の組立・解体などを行います。
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section navy-section">
+    <div class="section-title light reveal">
+        <p>SAFETY</p>
+        <h2>安全を第一に</h2>
+    </div>
+
+    <div class="business-list">
+        <div class="business-item reveal">
+            <h3>安全確認の徹底</h3>
+            <p>
+                作業前の確認、声かけ、現場でのルールを大切にし、事故のない現場づくりを目指します。
+            </p>
+        </div>
+
+        <div class="business-item reveal">
+            <h3>チームで支える現場</h3>
+            <p>
+                一人で抱え込まず、仲間と連携しながら作業を進めることを大切にしています。
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section cta-section">
+    <div class="reveal">
+        <p>RECRUIT</p>
+        <h2>未経験から、現場を支える職人へ。</h2>
+        <a href="/contact" class="btn primary">応募する</a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <img src="/images/logo.jpg" alt="株式会社楓組" class="footer-logo">
+            <p>街を支える、誇れる仕事。</p>
+        </div>
+
+        <div>
+            <h3>株式会社楓組</h3>
+            <p>代表者名：三好 慎吾</p>
+            <p>所在地：〒342-0055 埼玉県吉川市吉川228</p>
+            <p>他の拠点：〒342-0033 埼玉県吉川市中曽根2-17-10</p>
+            <p>電話番号：048-981-7664</p>
+            <p>資本金：100千円</p>
+            <p>建設業許可番号：埼玉県知事許可 第070877号</p>
+            <p>業務内容：とび・土工工事</p>
+            <p>Mail：kaedegumi-kobayashi@gmail.com</p>
+        </div>
+    </div>
+
+    <p class="copy">© KAEDEGUMI All Rights Reserved.</p>
+</footer>
+
+<a href="/contact" class="fixed-cta">応募する</a>
+<a href="#" class="page-top" id="pageTop">↑</a>
+
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>
