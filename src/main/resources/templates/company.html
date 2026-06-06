@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>会社紹介 | 株式会社楓組</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<div class="page-transition" id="pageTransition">
+    <div class="loader"></div>
+</div>
+
+<header class="site-header scrolled">
+    <a href="/" class="logo-link">
+        <img src="/images/logo.jpg" alt="株式会社楓組">
+    </a>
+
+    <nav class="nav" id="nav">
+	    <a href="/">HOME</a>
+	    <a href="/company">会社紹介</a>
+	    <a href="/works">事業内容</a>
+	    <a href="/staff">社員の声</a>
+	    <a href="/news">ニュース</a>
+	    <a href="/requirements">募集要項</a>
+	    <a href="/contact" class="nav-cta">応募する</a>
+	</nav>
+
+    <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+</header>
+
+<section class="page-hero">
+    <div class="reveal">
+        <p>COMPANY</p>
+        <h1>会社紹介</h1>
+    </div>
+</section>
+
+<section class="section white">
+    <div class="section-title reveal">
+        <p>PROFILE</p>
+        <h2>会社概要</h2>
+    </div>
+
+    <div class="confirm-box reveal">
+        <table class="confirm-table">
+            <tr>
+                <th>会社名</th>
+                <td>株式会社楓組</td>
+            </tr>
+            <tr>
+                <th>代表者名</th>
+                <td>三好 慎吾</td>
+            </tr>
+            <tr>
+                <th>所在地</th>
+                <td>〒342-0055<br>埼玉県吉川市吉川228</td>
+            </tr>
+            <tr>
+                <th>他の拠点</th>
+                <td>〒342-0033<br>埼玉県吉川市中曽根2-17-10</td>
+            </tr>
+            <tr>
+                <th>電話番号</th>
+                <td>048-981-7664</td>
+            </tr>
+            <tr>
+                <th>資本金</th>
+                <td>100千円</td>
+            </tr>
+            <tr>
+                <th>建設業許可番号</th>
+                <td>埼玉県知事許可 第070877号</td>
+            </tr>
+            <tr>
+                <th>業務内容</th>
+                <td>とび・土工工事</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<section class="section gray">
+    <div class="section-title reveal">
+        <p>MESSAGE</p>
+        <h2>代表メッセージ</h2>
+    </div>
+
+    <div class="two-column">
+        <div class="image-card reveal">
+            <img src="/images/work.jpg" alt="株式会社楓組の現場">
+        </div>
+
+        <div class="reveal">
+            <h3>安全と信頼を大切に、街を支える仕事を。</h3>
+            <p>
+                株式会社楓組は、埼玉県吉川市を拠点に、とび・土工工事を行っています。
+                現場で大切なのは、技術だけではありません。
+                安全を守る姿勢、仲間との連携、そして一つひとつの仕事への責任感です。
+            </p>
+            <p>
+                未経験の方でも、基礎から丁寧に覚えていける環境を整えています。
+                手に職をつけたい方、誇れる仕事をしたい方を歓迎します。
+            </p>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <img src="/images/logo.jpg" alt="株式会社楓組" class="footer-logo">
+            <p>街を支える、誇れる仕事。</p>
+        </div>
+
+        <div>
+            <h3>株式会社楓組</h3>
+            <p>代表者名：三好 慎吾</p>
+            <p>所在地：〒342-0055 埼玉県吉川市吉川228</p>
+            <p>他の拠点：〒342-0033 埼玉県吉川市中曽根2-17-10</p>
+            <p>電話番号：048-981-7664</p>
+            <p>資本金：100千円</p>
+            <p>建設業許可番号：埼玉県知事許可 第070877号</p>
+            <p>業務内容：とび・土工工事</p>
+            <p>Mail：kaedegumi-kobayashi@gmail.com</p>
+        </div>
+    </div>
+
+    <p class="copy">© KAEDEGUMI All Rights Reserved.</p>
+</footer>
+
+<a href="/contact" class="fixed-cta">応募する</a>
+<a href="#" class="page-top" id="pageTop">↑</a>
+
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>
